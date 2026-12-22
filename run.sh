@@ -1,7 +1,8 @@
+
 #!/bin/bash
-# Gino: cosi' me lo ricordo.
+set -e
 
 fastmcp run server.py \
   --transport streamable-http \
-  --host 0.0.0.0 \
+  --host 127.0.0.1 \
   --port 8765
